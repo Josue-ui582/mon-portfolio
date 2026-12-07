@@ -189,6 +189,9 @@ export const projects: Project[] = [
       en: "Company website and Buy Now Pay Later platform for refurbished smartphones: customers pay for their phone in installments, under a standard or an employee contract. Feature development, bug fixing and support.",
     },
     technologies: ["Next.js", "TypeScript", "Python"],
+    imageUrl: "/sikili.png",
+    githubUrl: "https://github.com/Sikili-Tech/sikili-website",
+    liveUrl: "https://sikili.io/",
   },
   {
     title: "Magnifique Décor",
