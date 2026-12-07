@@ -40,7 +40,7 @@ const fr = {
     paragraphs: [
       "Mon parcours commence en 2021 à l'Université d'Abomey-Calavi, en Physique-Chimie. Après deux années qui ont forgé ma rigueur scientifique et mon goût pour la résolution de problèmes, j'ai choisi de quitter la filière en 2e année pour me reconvertir dans le développement web.",
       "J'ai appris à coder seul, en autodidacte, sans passer par une école d'informatique. Depuis plus de 3 ans, je pratique le développement web au quotidien : j'ai appris à maîtriser l'écosystème JavaScript moderne (React, Next.js, Node.js, NestJS) et à concevoir des applications performantes, typées et orientées produit, aujourd'hui en production chez Sikili et La Zone.",
-      "En parallèle de mon travail de développeur, j'apprends le Machine Learning en ligne. Boursier Ishiro, je suis le cursus Machine Learning Engineer sur DataCamp : préparation des données, entraînement et évaluation de modèles, MLOps et mise en production. Mon objectif : livrer des produits capables d'exploiter la donnée et d'intégrer des modèles d'IA de bout en bout. À terme, je souhaite poursuivre des études supérieures à l'étranger, notamment via une bourse, pour obtenir une licence.",
+      "En parallèle de mon travail de développeur, j'apprends le Machine Learning en ligne. Boursier Isheero, je suis le cursus Machine Learning Engineer sur DataCamp : préparation des données, entraînement et évaluation de modèles, MLOps et mise en production. Mon objectif : livrer des produits capables d'exploiter la donnée et d'intégrer des modèles d'IA de bout en bout.",
     ],
     highlights: [
       { title: "Full-Stack", text: "Interfaces React/Next.js, APIs Node.js/NestJS, bases SQL & NoSQL." },
@@ -148,7 +148,7 @@ const en: Dictionary = {
     paragraphs: [
       "My journey started in 2021 at the University of Abomey-Calavi, studying Physics and Chemistry. After two years that shaped my scientific rigor and my taste for problem solving, I chose to leave the program in my second year to move into web development.",
       "I taught myself to code, without going through a computer science school. For more than 3 years I've been doing web development every day: I learned to master the modern JavaScript ecosystem (React, Next.js, Node.js, NestJS) and to build fast, type-safe, product-oriented applications, now running in production at Sikili and La Zone.",
-      "Alongside my developer work, I'm learning Machine Learning online. As an Ishiro scholar, I'm following DataCamp's Machine Learning Engineer track: data preparation, model training and evaluation, MLOps and deployment. My goal: ship products that leverage data and integrate AI models end to end. In the future, I'd like to pursue higher education abroad, ideally through a scholarship, to earn a bachelor's degree.",
+      "Alongside my developer work, I'm learning Machine Learning online. As an Isheero scholar, I'm following DataCamp's Machine Learning Engineer track: data preparation, model training and evaluation, MLOps and deployment. My goal: ship products that leverage data and integrate AI models end to end.",
     ],
     highlights: [
       { title: "Full-Stack", text: "React/Next.js interfaces, Node.js/NestJS APIs, SQL & NoSQL databases." },

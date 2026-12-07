@@ -308,12 +308,12 @@ export interface EducationItem {
 export const education: EducationItem[] = [
   {
     title: { fr: "Cursus Machine Learning Engineer (en ligne)", en: "Machine Learning Engineer Track (online)" },
-    school: { fr: "DataCamp — Bourse Ishiro", en: "DataCamp — Ishiro scholarship" },
+    school: { fr: "DataCamp — Bourse Isheero", en: "DataCamp — Isheero scholarship" },
     period: { fr: "2026 — En cours", en: "2026 — Ongoing" },
     inProgress: true,
     description: {
-      fr: "Boursier Ishiro, je suis le parcours Machine Learning Engineer : Python pour la data, entraînement et évaluation de modèles, MLOps, suivi d'expériences et déploiement de modèles en production.",
-      en: "As an Ishiro scholar, I'm following the Machine Learning Engineer track: Python for data, model training and evaluation, MLOps, experiment tracking and deploying models to production.",
+      fr: "Boursier Isheero, je suis le parcours Machine Learning Engineer : Python pour la data, entraînement et évaluation de modèles, MLOps, suivi d'expériences et déploiement de modèles en production.",
+      en: "As an Isheero scholar, I'm following the Machine Learning Engineer track: Python for data, model training and evaluation, MLOps, experiment tracking and deploying models to production.",
     },
     tags: ["Python", "Scikit-learn", "MLOps", "MLflow", "Docker"],
   },
