@@ -1,19 +1,30 @@
-# Portfolio HOUNHOUI Josué Fullstack developer
-Ceci est mon portfolio en tant que développeur web. Un site par lequel je mets en avant mon expertise et mon savoir faire.
+# Portfolio — Josué HOUNHOUI
 
-## 🚀 Fonctionnalités
+Portfolio de Josué HOUNHOUI, développeur Full-Stack et intégrateur IA (en formation Machine Learning Engineering).
 
-- ✅ Fonctionnalité sombre/claire
-- ✅ Pages web responsives
-- ✅ Envoie d'email optimisé
+## Fonctionnalités
 
-## 🛠️ Technologies utilisées
+- One-page avec sections : Accueil, À propos, Compétences, Expérience, Projets, Formation, Contact
+- Bilingue français / anglais (bouton FR/EN, langue mémorisée, détection de la langue du navigateur)
+- Thème clair / sombre
+- Page `/projets` avec filtre projets pro / perso
+- Formulaire de contact via Formspree
+- Export statique (`next build` → dossier `out/`)
 
-- Next JS, Typescript, Tailwind CSS
+## Stack
 
-## 📦 Installation
+Next.js 13 (App Router), TypeScript, Tailwind CSS, Framer Motion.
+
+## Modifier le contenu
+
+- Textes de l'interface (FR/EN) : `lib/i18n/translations.ts`
+- Profil, expériences, compétences, projets, formation : `lib/content.ts`
+
+Chaque texte de contenu est un objet `{ fr, en }`.
+
+## Lancer en local
 
 ```bash
-git clone https://github.com/ton-utilisateur/ton-projet.git
-cd ton-projet
+npm install
 npm run dev
+```
