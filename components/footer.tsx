@@ -1,94 +1,74 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
+import { useLanguage } from "@/components/language-provider";
+import { sectionIds } from "@/components/navigation";
+import { profile } from "@/lib/content";
 
 export function Footer() {
+  const { t } = useLanguage();
+
   return (
-    <motion.footer
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
-      className="border-t"
-    >
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <footer className="border-t">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div className="grid grid-cols-1 md:grid-cols-[1.5fr_1fr_1fr] gap-10">
           <div>
-            <h3 className="font-bold text-lg mb-4">Navigation</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link href="/" className="text-muted-foreground hover:text-primary transition-colors">
-                  Accueil
-                </Link>
-              </li>
-              <li>
-                <Link href="/projets" className="text-muted-foreground hover:text-primary transition-colors">
-                  Projets
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="text-muted-foreground hover:text-primary transition-colors">
-                  À propos
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors">
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="font-bold text-lg mb-4">Contact</h3>
-            <ul className="space-y-2">
-              <li className="text-muted-foreground">Abomey-Calavi Bénin</li>
-              <li>
+            <Link href="/" className="text-lg font-bold tracking-tight">
+              Josué<span className="text-primary">.</span>H
+            </Link>
+            <p className="mt-3 max-w-xs text-sm text-muted-foreground">{t.footer.tagline}</p>
+            <div className="mt-5 flex gap-3">
+              {[
+                { href: profile.github, icon: Github, label: "GitHub" },
+                { href: profile.linkedin, icon: Linkedin, label: "LinkedIn" },
+                { href: `mailto:${profile.email}`, icon: Mail, label: "Email" },
+              ].map(({ href, icon: Icon, label }) => (
                 <a
-                  href="mailto:hounhouijosue1@gmail.com"
-                  className="text-muted-foreground hover:text-primary transition-colors"
+                  key={label}
+                  href={href}
+                  target={href.startsWith("http") ? "_blank" : undefined}
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="text-muted-foreground transition-colors hover:text-primary"
                 >
-                  hounhouijosue1@gmail.com
+                  <Icon className="h-5 w-5" />
                 </a>
-              </li>
-              <li className="text-muted-foreground">+229 01 52 53 62 86</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="font-bold text-lg mb-4">Réseaux sociaux</h3>
-            <div className="flex space-x-4">
-              <a
-                href="https://github.com/Josue-ui582"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Github className="h-6 w-6" />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/josu%C3%A9-j%C3%A9sugnon/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Linkedin className="h-6 w-6" />
-              </a>
-              <a
-                href="mailto:hounhouijosue1@gmail.com"
-                className="text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Mail className="h-6 w-6" />
-              </a>
+              ))}
             </div>
           </div>
+
+          <div>
+            <h3 className="mb-4 font-semibold">{t.footer.navigation}</h3>
+            <ul className="grid grid-cols-2 gap-2 text-sm">
+              {sectionIds.map((id) => (
+                <li key={id}>
+                  <Link href={`/#${id}`} className="text-muted-foreground transition-colors hover:text-primary">
+                    {t.nav[id]}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-4 font-semibold">{t.footer.contact}</h3>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>{t.contact.locationValue}</li>
+              <li>
+                <a href={`mailto:${profile.email}`} className="transition-colors hover:text-primary">
+                  {profile.email}
+                </a>
+              </li>
+              <li>{profile.phone}</li>
+            </ul>
+          </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Mon Portfolio. Tous droits réservés.</p>
+        <div className="mt-10 border-t pt-6 text-center text-sm text-muted-foreground">
+          &copy; {new Date().getFullYear()} {profile.name}. {t.footer.rights}
         </div>
       </div>
-    </motion.footer>
+    </footer>
   );
 }
